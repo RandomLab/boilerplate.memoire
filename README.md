@@ -2,9 +2,10 @@
 
 ## Nomenclature
 
-Le poids final du dossier est de 3 mo max
-Le dossier est nommé avec prenom-nom (sans accents ni caractères spéciaux)
-Pas de fichiers de travail dans le dossier (fichiers natifs texte et image)
+- Le poids final du dossier est de 3 mo max
+- Le dossier est nommé avec prenom-nom (sans accents ni caractères spéciaux)
+- Pas de fichiers de travail dans le dossier (fichiers natifs texte et image)
+- Une page html unique
 
 ### Structure
 - index.html
@@ -28,6 +29,8 @@ Pas de fichiers de travail dans le dossier (fichiers natifs texte et image)
 `pandoc -t html -s Stiegler.odt -s -o output.html --metadata title="stiegler" `
 
 https://pandoc.org/demos.html
+
+- Google doc > docx ou odt > html
 
 ## Compression des images
 
@@ -66,6 +69,15 @@ https://www.npmjs.com/package/live-server
 - La librairie utilisée : https://weasyprint.org/
 - Pour générer la version pdf depuis votre page web 
 `weasyprint http://127.0.0.1 memoire.pdf` 
+
+## Alternative pour faire le pdf
+- LaTex : https://www.latex-project.org/
+- Scribus : https://www.scribus.net/
+- DesignCraft : https://getartcraft.com/apps/designcraft
+
+## Fontes
+
+- Une liste de fontes libres : https://codeberg.org/jeremien/fontes-libres
 
 ## Licence
 [Creative Commons Attribution NonCommercial 4.0 Inter](https://creativecommons.org/licenses/by-nc/4.0/deed.en)
