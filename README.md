@@ -79,6 +79,11 @@ https://www.npmjs.com/package/live-server
 
 - Une liste de fontes libres : https://codeberg.org/jeremien/fontes-libres
 
+## Références 
+
+- https://aoc.media/ 
+- https://journal.dampress.org/
+
 ## Licence
 [Creative Commons Attribution NonCommercial 4.0 Inter](https://creativecommons.org/licenses/by-nc/4.0/deed.en)
 sauf images et texte cités, vidéo, fontes qui ont leur propres licences
